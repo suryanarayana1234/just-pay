@@ -1,0 +1,5 @@
+ALTER TABLE transactions
+ADD COLUMN reversal_reason TEXT NOT NULL DEFAULT '';
+
+ALTER TABLE ledger_entries
+ADD COLUMN is_reversal BOOLEAN NOT NULL DEFAULT FALSE;
